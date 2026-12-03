@@ -269,7 +269,7 @@ html.ask-open { overflow: hidden; }
     <h1>We set up your apartment before you land.</h1>
     <div class="hero-row">
       <div>
-        <p class="sub">You send photos of rooms you like. We plan your place around them and have everything delivered and built before your flight.</p>
+        <p class="sub">Tell us about your apartment and your budget. We have the furniture delivered and built before your flight.</p>
         <p class="fine">We’re five Cornell students and we haven’t launched yet. Join the early list and we’ll email you when we’re ready.</p>
       </div>
       <div class="hero-cta"><a class="btn btn-white" data-note href="#signup">Join the early list</a></div>
@@ -305,13 +305,13 @@ html.ask-open { overflow: hidden; }
     <div class="story-track" id="story-track">
       <div class="story-stage">
         <ol class="steps" id="steps">
-          <li class="step is-on"><span class="num">I.</span><div><h3>Tell us about your place</h3><p>Share the listing or floor plan, your move-in date, and a few photos of rooms you like. Screenshots from Pinterest, Instagram, or Xiaohongshu are fine.</p></div></li>
-          <li class="step"><span class="num">II.</span><div><h3>See the plan</h3><p>On a video call we walk you through a floor plan and every item, with photos and prices. We don’t buy anything until you approve it. You pay half at that point.</p></div></li>
+          <li class="step is-on"><span class="num">I.</span><div><h3>Tell us about your place</h3><p>Share the listing or floor plan, your move-in date, the furniture you’re missing and your budget.</p></div></li>
+          <li class="step"><span class="num">II.</span><div><h3>Approve the package</h3><p>We recommend a package and send you the item list with prices. We don’t buy anything until you approve it. You pay half at that point.</p></div></li>
           <li class="step"><span class="num">III.</span><div><h3>We set it up</h3><p>The furniture ships to your apartment and a local crew puts it together and arranges the room. You pay the second half before they start. We send you photos when the room is done.</p></div></li>
           <li class="step"><span class="num">IV.</span><div><h3>Walk in</h3><p>Pick up your keys and open the door. We’ll check in during your first week in case anything needs fixing.</p></div></li>
         </ol>
         <figure class="plate">
-          <svg id="plate-story" role="img" aria-label="Drawing of one room that changes as you scroll: empty, then plan marks on the floor, then furniture, then styling."></svg>
+          <svg id="plate-story" role="img" aria-label="Drawing of one room that changes as you scroll: empty, then plan marks on the floor, then furniture, then the finished room."></svg>
           <figcaption><span id="story-cap">Step I</span>The same room</figcaption>
         </figure>
       </div>
@@ -321,15 +321,15 @@ html.ask-open { overflow: hidden; }
   <section class="pricing" id="pricing" aria-labelledby="price-title">
     <div class="wrap">
       <p class="label">Planned pricing</p>
-      <h2 id="price-title">You pay one price for the whole apartment.</h2>
+      <h2 id="price-title">A bed first, or the basics for daily life.</h2>
       <dl class="price-list">
-        <div class="price-row"><dt>Studio<span>One room</span></dt><dd class="price-v">$4,500</dd></div>
-        <div class="price-row"><dt>One bedroom<span>Bedroom and living room</span></dt><dd class="price-v">$6,800</dd></div>
-        <div class="price-row"><dt>Two bedroom<span>Two bedrooms and living room</span></dt><dd class="price-v">$9,500</dd></div>
+        <div class="price-row"><dt>Bed only<span>Full-size bed and mattress</span></dt><dd class="price-v">$699</dd></div>
+        <div class="price-row"><dt>Basic room<span>Bed, mattress, desk, chair and storage</span></dt><dd class="price-v">$1,199</dd></div>
+        <div class="price-row"><dt>Essentials<span>Bed, desk, chair, sofa and table</span></dt><dd class="price-v">$2,500</dd></div>
       </dl>
       <div class="price-foot">
-        <p>That covers design, furniture, delivery, assembly and styling. It’s a one-time payment, not a rental, so you keep everything.</p>
-        <p>Half is due when you approve the plan, the rest before we install. Booking early takes 5% off.</p>
+        <p>Every package covers the furniture, delivery and assembly. It’s a one-time payment, not a rental, so you keep everything.</p>
+        <p>Half is due when you approve the package, the rest before we install.</p>
         <p class="note">We’re still testing these prices, so they could change. Joining the list doesn’t commit you to anything.</p>
       </div>
     </div>
@@ -346,7 +346,7 @@ html.ask-open { overflow: hidden; }
         <ul class="checks">
           <li><button type="button" class="check" id="fit-unfurnished" aria-pressed="false"><span class="box"><svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#FEFDFB" stroke-width="2.2" stroke-linecap="square"/></svg></span>My apartment comes unfurnished.</button></li>
           <li><button type="button" class="check" id="fit-signed" aria-pressed="false"><span class="box"><svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#FEFDFB" stroke-width="2.2" stroke-linecap="square"/></svg></span>I sign my lease from abroad, without seeing the place.</button></li>
-          <li><button type="button" class="check" id="fit-stay" aria-pressed="false"><span class="box"><svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#FEFDFB" stroke-width="2.2" stroke-linecap="square"/></svg></span>I’ll study in the US for two years or more.</button></li>
+          <li><button type="button" class="check" id="fit-stay" aria-pressed="false"><span class="box"><svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#FEFDFB" stroke-width="2.2" stroke-linecap="square"/></svg></span>I’m an incoming international business student.</button></li>
         </ul>
         <p class="result" id="fit-result" aria-live="polite">Tap the ones that are true for you.</p>
         <a class="btn btn-line" data-note href="#signup">Join the list</a>
@@ -361,10 +361,10 @@ html.ask-open { overflow: hidden; }
       </div>
       <div>
         <details class="qa"><summary>How do you get into my apartment before I arrive? <span class="pm" aria-hidden="true"></span></summary><p>That depends on your landlord. We’d follow whatever key process they use, and you’d see photos of the finished room before your flight.</p></details>
-        <details class="qa"><summary>What if I don’t like something? <span class="pm" aria-hidden="true"></span></summary><p>You approve each item before we buy it. If something sells out, we check with you before picking a replacement.</p></details>
+        <details class="qa"><summary>What if I don’t like something? <span class="pm" aria-hidden="true"></span></summary><p>You see the item list and the price first. We don’t buy anything until you approve it.</p></details>
         <details class="qa"><summary>Who pays, me or my parents? <span class="pm" aria-hidden="true"></span></summary><p>Whoever you like. You plan it with us and either of you can pay. The price is fixed before we buy anything.</p></details>
         <details class="qa"><summary>Is RoomReady open yet? <span class="pm" aria-hidden="true"></span></summary><p>No. We’re five Cornell students, and we’re still working out the details by talking to students who are moving.</p></details>
-        <details class="qa"><summary>Which cities will you start in? <span class="pm" aria-hidden="true"></span></summary><p>A few college towns first. If you tell us where you’re moving, it helps us decide.</p></details>
+        <details class="qa"><summary>Which cities will you start in? <span class="pm" aria-hidden="true"></span></summary><p>One school and a small area around it first. If you tell us where you’re moving, it helps us decide where to go next.</p></details>
         <details class="qa"><summary>What happens after I join the list? <span class="pm" aria-hidden="true"></span></summary><p>We’ll email you when RoomReady is ready. Before then, one of us may write to ask how your move went. We won’t share your email with anyone.</p></details>
       </div>
     </div>
@@ -391,7 +391,7 @@ html.ask-open { overflow: hidden; }
       <legend>Which of these are true for you?</legend>
       <label class="ask-check"><input type="checkbox" id="ask-unfurnished"><span>My apartment comes unfurnished.</span></label>
       <label class="ask-check"><input type="checkbox" id="ask-signed"><span>I sign my lease from abroad, without seeing the place.</span></label>
-      <label class="ask-check"><input type="checkbox" id="ask-stay"><span>I’ll study in the US for two years or more.</span></label>
+      <label class="ask-check"><input type="checkbox" id="ask-stay"><span>I’m an incoming international business student.</span></label>
     </fieldset>
     <label class="ask-lab" for="ask-email">Your email</label>
     <input id="ask-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
@@ -676,7 +676,7 @@ function drawRoomLine(svg, idp) {
       'Fits ' + yes.filter(Boolean).length + ' of 3',
       'Unfurnished apartment: ' + (yes[0] ? 'yes' : 'no'),
       'Signed the lease from abroad without seeing it: ' + (yes[1] ? 'yes' : 'no'),
-      'Staying in the US two years or more: ' + (yes[2] ? 'yes' : 'no')
+      'Incoming international business student: ' + (yes[2] ? 'yes' : 'no')
     ].join('\n') + (askNote.value.trim() ? '\nTheir note: ' + askNote.value.trim() : '');
     const done = () => { askForm.hidden = true; askDone.hidden = false; askForm.reset(); askDone.querySelector('button').focus(); };
     if (askForm.elements.website.value) { done(); return; }
